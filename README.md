@@ -17,7 +17,7 @@ order book and the Chainlink stream each market settles on.
 npm i -g outcometick          # the ot CLI (Node 24)
 ot init my-strategy --template favourite-near-close --lang python
 ot check my-strategy
-curl -L https://github.com/outcometick/polymarket-tick-data-samples/releases/latest/download/polymarket-data-samples.tar.gz | tar xz
+curl -L https://github.com/outcometick/polymarket-data-samples/releases/latest/download/polymarket-data-samples.tar.gz | tar xz
 ot run my-strategy --data ./polymarket-data-samples
 ```
 

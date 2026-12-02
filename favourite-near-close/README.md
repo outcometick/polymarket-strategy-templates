@@ -14,7 +14,7 @@ Python 3.14 — `python/strategy.py`:
 ```bash
 ot check favourite-near-close/python
 # the free sample day (one download, no key)
-curl -L https://github.com/outcometick/polymarket-tick-data-samples/releases/latest/download/polymarket-data-samples.tar.gz | tar xz
+curl -L https://github.com/outcometick/polymarket-data-samples/releases/latest/download/polymarket-data-samples.tar.gz | tar xz
 ot run favourite-near-close/python --data ./polymarket-data-samples
 ```
 
@@ -23,7 +23,7 @@ Node.js 24 — `nodejs/strategy.mjs`:
 ```bash
 ot check favourite-near-close/nodejs
 # the free sample day (one download, no key)
-curl -L https://github.com/outcometick/polymarket-tick-data-samples/releases/latest/download/polymarket-data-samples.tar.gz | tar xz
+curl -L https://github.com/outcometick/polymarket-data-samples/releases/latest/download/polymarket-data-samples.tar.gz | tar xz
 ot run favourite-near-close/nodejs --data ./polymarket-data-samples
 ```
 
